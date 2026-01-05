@@ -18,6 +18,19 @@ code {
     monospace;
 }
 
+.main-heading{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 25px;
+}
+
+.main-heading h1{
+  text-align: center;
+  color: orange;
+}
+
 .searchBar{
   display: flex;
   justify-content: center;

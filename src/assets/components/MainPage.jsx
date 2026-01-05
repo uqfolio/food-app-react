@@ -1,7 +1,7 @@
 import React from 'react'
 import { useState } from 'react';
 import { useEffect } from 'react';
-import Mealcards from './MealCards';
+import MealCards from './MealCards';
 
 const MainPage = () => {
     const [data, setData]= useState ([]);
@@ -36,6 +36,10 @@ const MainPage = () => {
   console.log(data);
   return (
     <div className='container'>
+      <div className='main-heading'>
+        <h1>FOOD APP</h1>
+      <h5>Search Your Favourite Recipe</h5>
+      </div>
       <form onSubmit={myFunc} action="">
         <div className='searchBar'>
             <input onChange={handleInput} type="text" placeholder='Search (e.g. Chicken, Cake...)' value={search} />
@@ -43,7 +47,7 @@ const MainPage = () => {
         </div>
         </form>
         <div>
-            <Mealcards detail={data}/>
+            <MealCards detail={data}/>
         </div>
     </div>
   )
