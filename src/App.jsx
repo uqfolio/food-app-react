@@ -1,6 +1,6 @@
-import MainPage from './assets/components/Mainpage'
+import MainPage from './assets/components/MainPage'
 import MealInfo from './assets/components/MealInfo'
-import Mealcards from './assets/components/Mealcards'
+import Mealcards from './assets/components/MealCards'
 import { Route, Routes } from 'react-router-dom'
 import './App.css'
 import { useState } from 'react'

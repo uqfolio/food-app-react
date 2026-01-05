@@ -1,7 +1,7 @@
 import React from 'react'
 import { NavLink } from 'react-router-dom'
 
-const Mealcards = ({detail}) => {
+const MealCards = ({detail}) => {
     console.log(detail)
   return (
     <div className='meals'>
@@ -17,4 +17,4 @@ const Mealcards = ({detail}) => {
   )
 }
 
-export default Mealcards
+export default MealCards

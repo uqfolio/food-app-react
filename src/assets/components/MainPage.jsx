@@ -1,7 +1,7 @@
 import React from 'react'
 import { useState } from 'react';
 import { useEffect } from 'react';
-import Mealcards from './Mealcards';
+import Mealcards from './MealCards';
 
 const MainPage = () => {
     const [data, setData]= useState ([]);
